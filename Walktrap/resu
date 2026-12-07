@@ -1,0 +1,21 @@
+/Uni/M2/DataMining/walktrap/wt_evaluation.py
+Graph: 120430 nodes, 464764 edges
+
+[1] Evaluated partition: 4476 communities | Q = 0.8656
+
+[2] Stability on a sample of 15000 nodes (walk length=4, 3 graphs with 10% of edges removed)
+  perturbed 1: communities=1662 | NMI vs reference=0.939
+  perturbed 2: communities=1826 | NMI vs reference=0.940
+  perturbed 3: communities=1687 | NMI vs reference=0.945
+  mean NMI = 0.934 | mean ARI = 0.739
+
+[3] Structural metrics
+  Coverage (internal weight / total) = 0.882
+  Mean conductance (communities >= 50 users) = 0.119  (lower = better)
+
+[4] Content evaluation (games played)
+  Mean Jaccard intra = 0.421 | inter = 0.008 | ratio = 54.7x
+  favourite_game: NMI=0.624 (random 0.231) | ARI=0.052
+  dominant_tag: NMI=0.408 (random 0.155) | ARI=0.026
+
+File written: /home/leticia/Documents/Uni/M2/DataMining/walktrap/results_walktrap/evaluation_summary.csv

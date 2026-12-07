@@ -1,0 +1,2 @@
+walk_length,n_communities,modularity_Q,stability_NMI_mean,stability_ARI_mean,coverage,mean_conductance_(>=50_users),NMI_favourite_game,ARI_favourite_game,NMI_favourite_game_random,NMI_dominant_tag,ARI_dominant_tag,NMI_dominant_tag_random,jaccard_intra,jaccard_inter,ratio_intra_inter
+4,4476,0.8655503190199342,0.9338031996781025,0.7394298649407146,0.8820166114306945,0.11919976545685691,0.6236548264855962,0.052486722123178974,0.23091856478949518,0.4080880420207627,0.025504655055987265,0.15489356990765993,0.42067330681213955,0.007685868798966285,54.73334476757113

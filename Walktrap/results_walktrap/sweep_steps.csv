@@ -1,0 +1,5 @@
+steps,n_communities,modularity,seconds,graph
+2,1800,0.7432199207905428,2.0,sample (15000 nodes)
+3,1606,0.755874841408015,3.2,sample (15000 nodes)
+4,1436,0.7623685582542837,5.0,sample (15000 nodes)
+5,1633,0.7709223861759221,7.5,sample (15000 nodes)
