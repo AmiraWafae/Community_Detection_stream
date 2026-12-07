@@ -1,0 +1,2 @@
+n_communautes,modularite_Q,stabilite_NMI_moyen,stabilite_ARI_moyen,couverture,conductance_moyenne_(>=50_users),NMI_jeu_prefere,ARI_jeu_prefere,NMI_jeu_prefere_aleatoire,NMI_tag_dominant,ARI_tag_dominant,NMI_tag_dominant_aleatoire,jaccard_intra,jaccard_inter,ratio_intra_inter
+238,0.929889543663472,0.9286376565571951,0.8586540364542601,0.9378236976088709,0.06258409505309483,0.6170180304460517,0.3784721248139804,0.03404806764339257,0.3204479509950551,0.04023650940584881,0.025642396763308456,0.2149135169185897,0.006915547114848607,31.076863963104458
