@@ -2,7 +2,7 @@
 evaluation.py - Évaluation de la partition Leiden (à lancer APRÈS script.py)
 
 1) Qualité globale     : modularité Q, nombre de communautés
-2) Stabilité de Leiden : NMI / ARI entre plusieurs graines (seeds)
+2) Stabilité de Leiden : NMI (Normalized Mutual Information) / ARI (Adjusted Rand Index) entre plusieurs graines (seeds)
 3) Structure           : couverture et conductance moyenne
 4) Contenu             : similarité de Jaccard des jeux joués (intra vs inter-communautés)
                          et NMI / ARI vs pseudo-vérités terrain (jeu préféré, tag dominant)
